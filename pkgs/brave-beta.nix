@@ -5,8 +5,8 @@
   vulkanSupport ? false,
 }:
 let
-  version = "1.103.54";
-  hash = "05130vrv2sz8g2v9kzz1rwz3pqps50ag20sya85hlgd8bsw5x9hp";
+  version = "1.103.55";
+  hash = "1c585sng8787hsfn7chxzp899d8y06d42fv10rkym3w166ybg9gp";
 in
 callPackage ./build-brave.nix { inherit vulkanSupport; } {
   pname = "brave-beta";
